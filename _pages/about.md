@@ -47,7 +47,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 
 <div class="pub-list">
 <div class="pub">
-  <div class="pub-left"><span class="pub-tag">IEEE TAFFC</span><img src="/images/pubs/taffc.png?v={{ site.time | date: "%s" }}" alt="IEEE TAFFC paper figure"></div>
+  <div class="pub-left"><span class="pub-tag">IEEE TAFFC</span><img src="/images/pubs/taffc.gif?v={{ site.time | date: "%s" }}" alt="IEEE TAFFC paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">A unified framework for macro and micro expression recognition using dynamic facial graph modeling and visual stream</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
