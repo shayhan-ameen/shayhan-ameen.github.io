@@ -69,7 +69,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">DEGD: Learning a dual-encoder gated decoder for graph data augmentation</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
     <span class="pub-venue">Knowledge-Based Systems</span>, vol. 346, 116175, 2026 <span class="if-badge">IF 8.0 &middot; Q1</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1016/j.knosys.2026.116175" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib1');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1016/j.knosys.2026.116175" target="_blank" rel="noopener">DOI</a><a href="https://www.sciencedirect.com/science/article/pii/S0950705126009019" target="_blank" rel="noopener">HTML</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib1');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib1">@article{chowdhury2026degd,
   title   = {DEGD: Learning a dual-encoder gated decoder for graph data augmentation},
   author  = {Chowdhury, Shayhan Ameen and Uddin, Md Azher and Lee, Young-Koo},
