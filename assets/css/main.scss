@@ -40,10 +40,9 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 /* ---- Custom styling (matches a clean Roboto / Roboto Slab academic look) ---- */
-@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@300;400;500;700&display=swap");
 
-body, .page__content p, .page__content li, .page__content blockquote,
-.page__content td, .page__content th {
+html, body, .page__content, .page__content p, .page__content li, .page__content blockquote,
+.page__content td, .page__content th, .sidebar, .author__bio, .author__urls {
   font-family: 'Roboto', sans-serif;
   font-weight: 300;
   line-height: 1.6em;
