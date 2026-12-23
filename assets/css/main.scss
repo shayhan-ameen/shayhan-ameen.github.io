@@ -99,3 +99,4 @@ a:hover { color: #0b550b; text-decoration: underline; }
 .pub-btns a:hover { background: #0E710E; border-color: #0E710E; color: #fff; text-decoration: none; }
 .pub-bib { display: none; margin-top: 8px; padding: 8px 10px; font-size: 0.72em; line-height: 1.45; background: #f8f9f9; border: 1px solid #e5e5e5; border-radius: 4px; white-space: pre; overflow-x: auto; }
 @media (max-width: 600px) { .pub { flex-direction: column; } .pub-left { width: 100%; max-width: 260px; } }
+.page__content p.news { text-align: left; }

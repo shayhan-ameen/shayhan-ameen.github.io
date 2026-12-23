@@ -22,16 +22,16 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 
 ## News
 
-<p>
+<p class="news">
 <strong>Dec 2026</strong> Selected as an <span class="accent">InnoCORE Postdoctoral Fellow</span>.<br>
-<strong>Sep 2026</strong> Paper published in <span class="accent">IEEE Transactions on Affective Computing</span>: a unified framework for macro and micro expression recognition.<br>
-<strong>Sep 2026</strong> Korean patent application filed for DEGD, our graph data augmentation method.<br>
-<strong>Aug 2026</strong> Nominated by Kyung Hee University for the K-STAR Visa Track for Outstanding Science and Technology Talent.<br>
-<strong>Jul 2026</strong> Our multicenter offline RL study on ICU insulin dosing is published in <span class="accent">Scientific Reports</span>.<br>
-<strong>Jun 2026</strong> Presented "Trustworthy graph networks for micro-expression recognition" at the <span class="accent">Korea Computer Congress (KCC)</span>.<br>
-<strong>May 2026</strong> Paper published in <span class="accent">Knowledge-Based Systems</span>: DEGD, a dual-encoder gated decoder for graph data augmentation.<br>
-<strong>Mar 2026</strong> Paper published in <span class="accent">Signal, Image and Video Processing</span>: ST-MAGCN for facial micro-expression recognition.<br>
-<strong>Jan 2026</strong> Paper published in <span class="accent">IEEE Access</span>: PaCE-RL for personalized glycemic control in ICU nutrition transition.<br>
+<strong>Sep 2026</strong> Unified macro and micro expression recognition paper published in <span class="accent">IEEE TAFFC</span>.<br>
+<strong>Sep 2026</strong> Korean patent application filed for DEGD graph data augmentation.<br>
+<strong>Aug 2026</strong> Nominated by Kyung Hee University for the <span class="accent">K-STAR Visa Track</span>.<br>
+<strong>Jul 2026</strong> Multicenter offline RL study on ICU insulin dosing published in <span class="accent">Scientific Reports</span>.<br>
+<strong>Jun 2026</strong> Presented trustworthy graph networks for micro-expression recognition at <span class="accent">KCC 2026</span>.<br>
+<strong>May 2026</strong> DEGD graph data augmentation paper published in <span class="accent">Knowledge-Based Systems</span>.<br>
+<strong>Mar 2026</strong> ST-MAGCN micro-expression recognition paper published in <span class="accent">Signal, Image and Video Processing</span>.<br>
+<strong>Jan 2026</strong> PaCE-RL personalized glycemic control paper published in <span class="accent">IEEE Access</span>.<br>
 </p>
 <details class="old-news">
   <summary>Earlier news</summary>
