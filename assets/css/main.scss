@@ -39,3 +39,42 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+/* ---- Custom styling (matches a clean Roboto / Roboto Slab academic look) ---- */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Slab:wght@300;400;500;700&display=swap");
+
+body, .page__content p, .page__content li, .page__content blockquote,
+.page__content td, .page__content th {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  line-height: 1.6em;
+  color: #000;
+}
+.page__content strong, .page__content b { font-weight: 500; }
+h1, h2, h3, h4, h5, h6, .author__name, .page__title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  color: #000;
+}
+.page__content h2 {
+  font-size: 1.25em;
+  margin-top: 2em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid #f2f3f3;
+}
+a, a:visited { font-family: 'Roboto Slab', serif; color: #000; text-decoration: underline; word-wrap: break-word; }
+a:hover { color: #0b550b; text-decoration: none; }
+.author__urls a, .greedy-nav a, .page__footer a { font-family: 'Roboto', sans-serif; text-decoration: none; }
+.author__bio { font-size: 0.8em; }
+.author__urls .social-icons .fa, .author__urls .social-icons .fas, .author__urls .social-icons .fab { color: #000; }
+.venue { color: darkred; font-weight: 500; }
+.accent { color: #0E710E; }
+.old-news { margin: 0.5em 0 1em; }
+.old-news summary { color: #0E710E; cursor: pointer; list-style: none; font-family: 'Roboto', sans-serif; }
+.old-news summary::-webkit-details-marker { display: none; }
+.old-news summary::before { content: "\25B8 "; }
+.old-news[open] summary::before { content: "\25BE "; }
+.pub-title { font-size: 1.05em; font-weight: 500; }
+.page__content ul.pubs > li { margin-bottom: 0.9em; }
+.page__content ul.plain { list-style: none; margin-left: 0; }
+.page__content ul.plain > li { margin-bottom: 0.35em; }
+.page__footer { background-color: #f2f3f3; color: #333; }

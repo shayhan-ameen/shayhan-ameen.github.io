@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Shayhan Ameen Chowdhury"
 title_separator          : "-"
 name                     : &name "Shayhan Ameen Chowdhury"
-description              : &description "personal description"
+description              : &description "Shayhan Ameen Chowdhury, PhD candidate at Kyung Hee University. Spatio-temporal graph learning, computer vision, and healthcare AI."
 url                      : https://shayhan-ameen.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "shayhan-ameen.github.io"
@@ -82,12 +82,12 @@ analytics:
 author:
   name             : "Shayhan Ameen Chowdhury"
   avatar           : "profile.png"
-  bio              : "PhD Student at KHU in DKE Lab"
+  bio              : "PhD Candidate, Data and Knowledge Engineering Lab, Kyung Hee University"
   location         : "Suwon, South Korea"
-  employer         :
+  employer         : "Kyung Hee University"
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=y_pRgUIAAAAJ&hl"
-  email            : "shayhan.ameen@gmail.com"
+  email            : "shayhan@khu.ac.kr"
   researchgate     :  "https://www.researchgate.net/profile/Shayhan-Chowdhury"
   uri              :
   bitbucket        :
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         :
+  linkedin         : "shayhan-ameen"
   orcid            : "https://orcid.org/0000-0001-9411-2916"
   pinterest        :
   soundcloud       :
