@@ -1,6 +1,5 @@
 ---
 permalink: /
-title: "Shayhan Ameen Chowdhury"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
