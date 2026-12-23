@@ -47,7 +47,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 
 <div class="pub-list">
 <div class="pub">
-  <div class="pub-left"><span class="pub-tag">IEEE TAFFC</span><img src="/images/pubs/taffc.png" alt="IEEE TAFFC paper figure"></div>
+  <div class="pub-left"><span class="pub-tag">IEEE TAFFC</span><img src="/images/pubs/taffc.png?v={{ site.time | date: "%s" }}" alt="IEEE TAFFC paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">A unified framework for macro and micro expression recognition using dynamic facial graph modeling and visual stream</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
@@ -64,7 +64,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
   </div>
 </div>
 <div class="pub">
-  <div class="pub-left"><span class="pub-tag">KBS</span><img src="/images/pubs/kbs.png" alt="KBS paper figure"></div>
+  <div class="pub-left"><span class="pub-tag">KBS</span><img src="/images/pubs/kbs.png?v={{ site.time | date: "%s" }}" alt="KBS paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">DEGD: Learning a dual-encoder gated decoder for graph data augmentation</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
@@ -82,7 +82,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
   </div>
 </div>
 <div class="pub">
-  <div class="pub-left"><span class="pub-tag">Scientific Reports</span><img src="/images/pubs/scirep.png" alt="Scientific Reports paper figure"></div>
+  <div class="pub-left"><span class="pub-tag">Scientific Reports</span><img src="/images/pubs/scirep.png?v={{ site.time | date: "%s" }}" alt="Scientific Reports paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">Multicenter retrospective study of offline reinforcement learning for insulin dosing during parenteral to enteral nutrition transition in ICU patients</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Ga Young Shin, Seung Eun Lee, Seon-Sook Han, Sae Rom Kim, Young-Koo Lee, Jinkyeong Park<br>
@@ -100,7 +100,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
   </div>
 </div>
 <div class="pub">
-  <div class="pub-left"><span class="pub-tag">IEEE Access</span><img src="/images/pubs/access.png" alt="IEEE Access paper figure"></div>
+  <div class="pub-left"><span class="pub-tag">IEEE Access</span><img src="/images/pubs/access.png?v={{ site.time | date: "%s" }}" alt="IEEE Access paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">PaCE-RL: Context-aware reinforcement learning for personalized glycemic control in ICU nutrition transition</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Seong Eun Lee, Young-Koo Lee, Jinkyeong Park<br>
@@ -118,7 +118,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
   </div>
 </div>
 <div class="pub">
-  <div class="pub-left"><span class="pub-tag">SIVP</span><img src="/images/pubs/sivp.png" alt="SIVP paper figure"></div>
+  <div class="pub-left"><span class="pub-tag">SIVP</span><img src="/images/pubs/sivp.png?v={{ site.time | date: "%s" }}" alt="SIVP paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
