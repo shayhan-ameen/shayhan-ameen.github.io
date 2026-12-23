@@ -118,7 +118,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
   </div>
 </div>
 <div class="pub">
-  <div class="pub-left"><span class="pub-tag">SIVP</span><img src="/images/pubs/sivp.png?v={{ site.time | date: "%s" }}" alt="SIVP paper figure"></div>
+  <div class="pub-left"><span class="pub-tag">SIVP</span><img src="/images/pubs/sivp.gif?v={{ site.time | date: "%s" }}" alt="SIVP paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
