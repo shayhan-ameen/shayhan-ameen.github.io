@@ -25,12 +25,12 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 
 <p>
 <strong>Dec 2026</strong> Selected as an <span class="accent">InnoCORE Postdoctoral Fellow</span>.<br>
+<strong>Sep 2026</strong> Paper published in <span class="accent">IEEE Transactions on Affective Computing</span>: a unified framework for macro and micro expression recognition.<br>
 <strong>Sep 2026</strong> Korean patent application filed for DEGD, our graph data augmentation method.<br>
 <strong>Jul 2026</strong> Our multicenter offline RL study on ICU insulin dosing is published in <span class="accent">Scientific Reports</span>.<br>
-<strong>2026</strong> Paper accepted to <span class="accent">IEEE Transactions on Affective Computing</span>: a unified framework for macro and micro expression recognition.<br>
-<strong>2026</strong> Paper accepted to <span class="accent">Knowledge-Based Systems</span>: DEGD, a dual-encoder gated decoder for graph data augmentation.<br>
-<strong>2026</strong> Paper accepted to <span class="accent">IEEE Access</span>: PaCE-RL for personalized glycemic control in ICU nutrition transition.<br>
-<strong>2026</strong> Paper accepted to <span class="accent">Signal, Image and Video Processing</span>: ST-MAGCN for facial micro-expression recognition.<br>
+<strong>May 2026</strong> Paper published in <span class="accent">Knowledge-Based Systems</span>: DEGD, a dual-encoder gated decoder for graph data augmentation.<br>
+<strong>Mar 2026</strong> Paper published in <span class="accent">Signal, Image and Video Processing</span>: ST-MAGCN for facial micro-expression recognition.<br>
+<strong>Jan 2026</strong> Paper published in <span class="accent">IEEE Access</span>: PaCE-RL for personalized glycemic control in ICU nutrition transition.<br>
 <strong>2026</strong> Presented "Trustworthy graph networks for micro-expression recognition" at the <span class="accent">Korea Computer Congress (KCC)</span>.<br>
 <strong>2026</strong> Nominated by Kyung Hee University for the K-STAR Visa Track for Outstanding Science and Technology Talent.<br>
 </p>
@@ -51,27 +51,27 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 <ul class="pubs">
 <li><span class="pub-title">A unified framework for macro and micro expression recognition using dynamic facial graph modeling and visual stream</span> <a href="https://doi.org/10.1109/TAFFC.2026.3735247">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, M. A. Uddin, Y.-K. Lee<br>
-<span class="venue">IEEE Transactions on Affective Computing</span>, 2026 <span class="if-badge">IF 11.3</span></li>
+<span class="venue">IEEE Transactions on Affective Computing</span>, 2026 <span class="if-badge">IF 11.3 &middot; Q1</span></li>
 
 <li><span class="pub-title">DEGD: Learning a dual-encoder gated decoder for graph data augmentation</span> <a href="https://doi.org/10.1016/j.knosys.2026.116175">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, M. A. Uddin, Y.-K. Lee<br>
-<span class="venue">Knowledge-Based Systems</span>, vol. 346, 116175, 2026 <span class="if-badge">IF 8.0</span></li>
+<span class="venue">Knowledge-Based Systems</span>, vol. 346, 116175, 2026 <span class="if-badge">IF 8.0 &middot; Q1</span></li>
 
 <li><span class="pub-title">Multicenter retrospective study of offline reinforcement learning for insulin dosing during parenteral to enteral nutrition transition in ICU patients</span> <a href="https://doi.org/10.1038/s41598-026-63234-3">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, G. Y. Shin, S. E. Lee, S. S. Han, S. R. Kim, Y.-K. Lee, J. Park<br>
-<span class="venue">Scientific Reports</span>, vol. 16, 33559, 2026 <span class="if-badge">IF 4.9</span></li>
+<span class="venue">Scientific Reports</span>, vol. 16, 33559, 2026 <span class="if-badge">IF 4.9 &middot; Q1</span></li>
 
 <li><span class="pub-title">PaCE-RL: Context-aware reinforcement learning for personalized glycemic control in ICU nutrition transition</span> <a href="https://doi.org/10.1109/ACCESS.2026.3659181">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, S. E. Lee, Y.-K. Lee, J. Park<br>
-<span class="venue">IEEE Access</span>, vol. 14, pp. 22514-22532, 2026 <span class="if-badge">IF 4.2</span></li>
+<span class="venue">IEEE Access</span>, vol. 14, pp. 22514-22532, 2026 <span class="if-badge">IF 4.2 &middot; Q2</span></li>
 
 <li><span class="pub-title">Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition</span> <a href="https://doi.org/10.1007/s11760-026-05198-5">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, M. A. Uddin, Y.-K. Lee<br>
-<span class="venue">Signal, Image and Video Processing</span>, vol. 20, no. 3, 2026 <span class="if-badge">IF 2.7</span></li>
+<span class="venue">Signal, Image and Video Processing</span>, vol. 20, no. 3, 2026 <span class="if-badge">IF 2.7 &middot; Q3</span></li>
 
 <li><span class="pub-title">Semantic Skyline: Multi-embedding skyline query processing for RAG workloads in vector databases</span> <a href="https://doi.org/10.1109/ACCESS.2026.3724578">[paper]</a><br>
 M. A. Rahman, T. Kim, <strong>S. A. Chowdhury</strong>, M. M. K. Rasel, Y.-K. Lee<br>
-<span class="venue">IEEE Access</span>, vol. 14, pp. 128780-128808, 2026 <span class="if-badge">IF 4.2</span></li>
+<span class="venue">IEEE Access</span>, vol. 14, pp. 128780-128808, 2026 <span class="if-badge">IF 4.2 &middot; Q2</span></li>
 
 <li><span class="pub-title">Facial expression recognition based on multi-radius local gradient binary pattern</span><br>
 S. Yasmin, <strong>S. A. Chowdhury</strong><br>
