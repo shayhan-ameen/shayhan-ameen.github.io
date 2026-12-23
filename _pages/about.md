@@ -87,7 +87,7 @@ Researcher. Built models on longitudinal clinical and spirometry data to predict
 
 <ul class="pubs">
 <li><strong>Ph.D. Research Assistant</strong>, Data and Knowledge Engineering Lab, Kyung Hee University, South Korea, <span style="font-size:0.9em">Mar. 2022 - present</span></li>
-<li><strong>Assistant Professor</strong>, Computer Science and Engineering, International Islamic University Chittagong, Bangladesh, <span style="font-size:0.9em">Jul. 2018 - Feb. 2022</span> (on study leave since Feb. 2022)</li>
+<li><strong>Assistant Professor</strong>, Computer Science and Engineering, International Islamic University Chittagong, Bangladesh, <span style="font-size:0.9em">Jul. 2018 - Feb. 2022</span></li>
 <li><strong>Lecturer</strong>, Computer Science and Engineering, International Islamic University Chittagong, Bangladesh, <span style="font-size:0.9em">Sep. 2013 - Jun. 2018</span></li>
 </ul>
 
