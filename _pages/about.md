@@ -103,12 +103,12 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
   <div class="pub-left"><span class="pub-tag">IEEE Access</span><img src="/images/pubs/access.png?v={{ site.time | date: "%s" }}" alt="IEEE Access paper figure"></div>
   <div class="pub-body">
     <span class="pub-title">PaCE-RL: Context-aware reinforcement learning for personalized glycemic control in ICU nutrition transition</span><br>
-    <span class="pub-me">Shayhan Ameen Chowdhury</span>, Seong Eun Lee, Young-Koo Lee, Jinkyeong Park<br>
+    <span class="pub-me">Shayhan Ameen Chowdhury</span>, Seung Eun Lee, Young-Koo Lee, Jinkyeong Park<br>
     <span class="pub-venue">IEEE Access</span>, vol. 14, pp. 22514-22532, 2026 <span class="if-badge">IF 4.2 &middot; Q2</span>
     <div class="pub-btns"><a href="https://doi.org/10.1109/ACCESS.2026.3659181" target="_blank" rel="noopener">PAPER</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib3');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib3">@article{chowdhury2026pacerl,
   title   = {PaCE-RL: Context-aware reinforcement learning for personalized glycemic control in ICU nutrition transition},
-  author  = {Chowdhury, Shayhan Ameen and Lee, Seong Eun and Lee, Young-Koo and Park, Jinkyeong},
+  author  = {Chowdhury, Shayhan Ameen and Lee, Seung Eun and Lee, Young-Koo and Park, Jinkyeong},
   journal = {IEEE Access},
   volume  = {14},
   pages   = {22514--22532},
