@@ -52,7 +52,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">A unified framework for macro and micro expression recognition using dynamic facial graph modeling and visual stream</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
     <span class="pub-venue">IEEE Transactions on Affective Computing</span>, 2026 <span class="if-badge">IF 11.3 &middot; Q1</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1109/TAFFC.2026.3735247" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib0');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1109/TAFFC.2026.3735247" target="_blank" rel="noopener">PAPER</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib0');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib0">@article{chowdhury2026unified,
   title   = {A unified framework for macro and micro expression recognition using dynamic facial graph modeling and visual stream},
   author  = {Chowdhury, Shayhan Ameen and Uddin, Md Azher and Lee, Young-Koo},
@@ -69,7 +69,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">DEGD: Learning a dual-encoder gated decoder for graph data augmentation</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
     <span class="pub-venue">Knowledge-Based Systems</span>, vol. 346, 116175, 2026 <span class="if-badge">IF 8.0 &middot; Q1</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1016/j.knosys.2026.116175" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib1');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1016/j.knosys.2026.116175" target="_blank" rel="noopener">PAPER</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib1');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib1">@article{chowdhury2026degd,
   title   = {DEGD: Learning a dual-encoder gated decoder for graph data augmentation},
   author  = {Chowdhury, Shayhan Ameen and Uddin, Md Azher and Lee, Young-Koo},
@@ -87,7 +87,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">Multicenter retrospective study of offline reinforcement learning for insulin dosing during parenteral to enteral nutrition transition in ICU patients</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Ga Young Shin, Seung Eun Lee, Seon-Sook Han, Sae Rom Kim, Young-Koo Lee, Jinkyeong Park<br>
     <span class="pub-venue">Scientific Reports</span>, vol. 16, 33559, 2026 <span class="if-badge">IF 4.9 &middot; Q1</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1038/s41598-026-63234-3" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib2');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1038/s41598-026-63234-3" target="_blank" rel="noopener">PAPER</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib2');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib2">@article{chowdhury2026multicenter,
   title   = {Multicenter retrospective study of offline reinforcement learning for insulin dosing during parenteral to enteral nutrition transition in ICU patients},
   author  = {Chowdhury, Shayhan Ameen and Shin, Ga Young and Lee, Seung Eun and Han, Seon-Sook and Kim, Sae Rom and Lee, Young-Koo and Park, Jinkyeong},
@@ -105,7 +105,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">PaCE-RL: Context-aware reinforcement learning for personalized glycemic control in ICU nutrition transition</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Seong Eun Lee, Young-Koo Lee, Jinkyeong Park<br>
     <span class="pub-venue">IEEE Access</span>, vol. 14, pp. 22514-22532, 2026 <span class="if-badge">IF 4.2 &middot; Q2</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1109/ACCESS.2026.3659181" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib3');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1109/ACCESS.2026.3659181" target="_blank" rel="noopener">PAPER</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib3');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib3">@article{chowdhury2026pacerl,
   title   = {PaCE-RL: Context-aware reinforcement learning for personalized glycemic control in ICU nutrition transition},
   author  = {Chowdhury, Shayhan Ameen and Lee, Seong Eun and Lee, Young-Koo and Park, Jinkyeong},
@@ -123,7 +123,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
     <span class="pub-venue">Signal, Image and Video Processing</span>, vol. 20, no. 3, 137, 2026 <span class="if-badge">IF 2.7 &middot; Q3</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1007/s11760-026-05198-5" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib4');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1007/s11760-026-05198-5" target="_blank" rel="noopener">PAPER</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib4');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib4">@article{chowdhury2026stmagcn,
   title   = {Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition},
   author  = {Chowdhury, Shayhan Ameen and Uddin, Md Azher and Lee, Young-Koo},
