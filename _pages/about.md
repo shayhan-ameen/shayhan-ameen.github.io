@@ -94,7 +94,7 @@ S. Yasmin, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">Korea Computer Congress (KCC)</span>, 2026</li>
 
 <li><span class="pub-title">Sports-Net18: Various sports classification using transfer learning</span><br>
-M. Y. Farhad, S. Hossain, <strong>S. A. Chowdhury</strong><br>
+M. Y. Farhad, S. Hossain, M. R. K. Tanvir, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">IEEE STI</span>, 2020</li>
 
 <li><span class="pub-title">Bangladeshi hand sign language recognition from video</span><br>
@@ -191,7 +191,7 @@ Advisor: Prof. Kaushik Deb</li>
 
 <ul class="plain">
 <li><strong>K-STAR Visa Track for Outstanding Science and Technology Talent</strong>, nominated by Kyung Hee University, 2026</li>
-<li><strong>Kyung Hee University President Scholarship</strong> (graduate research scholarship), 2022 - 2027</li>
+<li><strong>Kyung Hee University President Scholarship</strong> (graduate research scholarship), 2022 - 2023</li>
 <li><strong>Best Teacher, Teaching Efficiency Rating</strong>, Department of CSE, IIUC, 2018 - 2022</li>
 <li><strong>B.Sc. with Distinction, 1st position in the department</strong>, IIUC, 2012</li>
 <li><strong>Contestant, ACM-ICPC Asia Regional Programming Contest</strong>, Dhaka Site, 2012</li>
@@ -216,7 +216,7 @@ Undergraduate theses I supervised that led to publications:
 ## Academic Service
 
 <ul class="plain">
-<li><strong>Reviewer:</strong> IEEE Transactions on Computational Social Systems, IEEE Access, The Journal of Supercomputing, Journal of King Saud University - Computer and Information Sciences, ECCE conference</li>
+<li><strong>Reviewer:</strong> IEEE Transactions on Computational Social Systems, Journal of King Saud University - Computer and Information Sciences, Frontiers in Artificial Intelligence, IEEE Access, The Journal of Supercomputing, ECCE conference</li>
 <li><strong>Judge</strong>, IIUC Inter-University Programming Contest (11th to 14th IIUPC), 2014 - 2020</li>
 <li><strong>Member Secretary</strong>, Conference Webpage Sub-Committee, ICISET 2016 and 2018</li>
 <li><strong>Convener</strong>, Webpage Sub-Committee, Science Olympiad 2018, ICWPSRI 2017, Techfest 2017</li>
