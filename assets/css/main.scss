@@ -82,3 +82,18 @@ a:hover { color: #0b550b; text-decoration: underline; }
 .author__avatar img { border-radius: 6px; }
 .if-badge { display: inline-block; background: #e8f5e9; color: #0E710E; border: 1px solid #c8e6c9; border-radius: 6px; padding: 0 8px; font-size: 0.8em; font-weight: 400; line-height: 1.6; vertical-align: middle; margin-left: 2px; }
 .page__content, .page__content p, .page__content li, .author__bio { text-align: justify; }
+
+/* publication cards */
+.pub-list { margin-bottom: 1em; }
+.pub { display: flex; gap: 1.3em; align-items: flex-start; margin-bottom: 1.6em; }
+.pub-left { width: 190px; flex: none; text-align: center; }
+.pub-tag { display: block; background: #8c192d; color: #fff; font-weight: 500; font-size: 0.85em; letter-spacing: 0.02em; border-radius: 4px; padding: 1px 6px; margin-bottom: 6px; line-height: 1.6; }
+.pub-left img { width: 100%; border: 1px solid #e5e5e5; border-radius: 4px; display: block; }
+.pub-body { flex: 1; min-width: 0; text-align: left; }
+.pub-me { font-weight: 400; border-bottom: 1px solid #000; }
+.pub-venue { font-style: italic; }
+.pub-btns { margin-top: 6px; }
+.pub-btns a { display: inline-block; border: 1px solid #000; color: #000; border-radius: 3px; padding: 1px 12px; font-size: 0.75em; font-weight: 400; letter-spacing: 0.05em; margin-right: 6px; text-decoration: none; line-height: 1.8; }
+.pub-btns a:hover { background: #0E710E; border-color: #0E710E; color: #fff; text-decoration: none; }
+.pub-bib { display: none; margin-top: 8px; padding: 8px 10px; font-size: 0.72em; line-height: 1.45; background: #f8f9f9; border: 1px solid #e5e5e5; border-radius: 4px; white-space: pre; overflow-x: auto; }
+@media (max-width: 600px) { .pub { flex-direction: column; } .pub-left { width: 100%; max-width: 260px; } }
