@@ -66,7 +66,9 @@ a:hover { color: #0b550b; text-decoration: underline; }
 .page__content a:hover { text-decoration: underline; }
 .author__urls a, .greedy-nav a, .page__footer a { font-family: 'Roboto', sans-serif; text-decoration: none; }
 .author__bio { font-size: 0.8em; }
-.author__urls .social-icons .fa, .author__urls .social-icons .fas, .author__urls .social-icons .fab { color: #000; }
+.author__urls a, .author__urls a:visited, .author__urls li { color: #000; }
+.author__urls .social-icons .fa, .author__urls .social-icons .fas, .author__urls .social-icons .fab,
+.author__urls .social-icons .fa-linkedin, .author__urls .social-icons .fa-github, .author__urls .social-icons .fa-researchgate, .author__urls .social-icons .fa-orcid { color: #000 !important; }
 .venue { color: darkred; font-weight: 500; }
 .accent { color: #0E710E; }
 .old-news { margin: 0.5em 0 1em; }
