@@ -87,7 +87,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">Multicenter retrospective study of offline reinforcement learning for insulin dosing during parenteral to enteral nutrition transition in ICU patients</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Ga Young Shin, Seung Eun Lee, Seon-Sook Han, Sae Rom Kim, Young-Koo Lee, Jinkyeong Park<br>
     <span class="pub-venue">Scientific Reports</span>, vol. 16, 33559, 2026 <span class="if-badge">IF 4.9 &middot; Q1</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1038/s41598-026-63234-3" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib2');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1038/s41598-026-63234-3" target="_blank" rel="noopener">DOI</a><a href="https://www.nature.com/articles/s41598-026-63234-3" target="_blank" rel="noopener">HTML</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib2');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib2">@article{chowdhury2026multicenter,
   title   = {Multicenter retrospective study of offline reinforcement learning for insulin dosing during parenteral to enteral nutrition transition in ICU patients},
   author  = {Chowdhury, Shayhan Ameen and Shin, Ga Young and Lee, Seung Eun and Han, Seon-Sook and Kim, Sae Rom and Lee, Young-Koo and Park, Jinkyeong},
@@ -123,7 +123,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
     <span class="pub-title">Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition</span><br>
     <span class="pub-me">Shayhan Ameen Chowdhury</span>, Md Azher Uddin, Young-Koo Lee<br>
     <span class="pub-venue">Signal, Image and Video Processing</span>, vol. 20, no. 3, 137, 2026 <span class="if-badge">IF 2.7 &middot; Q3</span>
-    <div class="pub-btns"><a href="https://doi.org/10.1007/s11760-026-05198-5" target="_blank" rel="noopener">DOI</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib4');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
+    <div class="pub-btns"><a href="https://doi.org/10.1007/s11760-026-05198-5" target="_blank" rel="noopener">DOI</a><a href="https://link.springer.com/article/10.1007/s11760-026-05198-5" target="_blank" rel="noopener">HTML</a><a href="javascript:void(0)" onclick="var b=document.getElementById('bib4');b.style.display=(b.style.display==='block'?'none':'block');">BIB</a></div>
     <pre class="pub-bib" id="bib4">@article{chowdhury2026stmagcn,
   title   = {Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition},
   author  = {Chowdhury, Shayhan Ameen and Uddin, Md Azher and Lee, Young-Koo},
