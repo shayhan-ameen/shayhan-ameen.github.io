@@ -44,9 +44,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
   </p>
 </details>
 
-## Publications
-
-**Journal Articles**
+## Selected Publications
 
 <ul class="pubs">
 <li><span class="pub-title">A unified framework for macro and micro expression recognition using dynamic facial graph modeling and visual stream</span> <a href="https://doi.org/10.1109/TAFFC.2026.3735247">[paper]</a><br>
@@ -68,90 +66,6 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 <li><span class="pub-title">Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition</span> <a href="https://doi.org/10.1007/s11760-026-05198-5">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, M. A. Uddin, Y.-K. Lee<br>
 <span class="venue">Signal, Image and Video Processing</span>, vol. 20, no. 3, 2026 <span class="if-badge">IF 2.7 &middot; Q3</span></li>
-
-<li><span class="pub-title">Semantic Skyline: Multi-embedding skyline query processing for RAG workloads in vector databases</span> <a href="https://doi.org/10.1109/ACCESS.2026.3724578">[paper]</a><br>
-M. A. Rahman, T. Kim, <strong>S. A. Chowdhury</strong>, M. M. K. Rasel, Y.-K. Lee<br>
-<span class="venue">IEEE Access</span>, vol. 14, pp. 128780-128808, 2026 <span class="if-badge">IF 4.2 &middot; Q2</span></li>
-
-<li><span class="pub-title">Facial expression recognition based on multi-radius local gradient binary pattern</span><br>
-S. Yasmin, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">International Journal of Imaging and Robotics</span>, vol. 20, no. 4, pp. 20-30, 2020</li>
-
-<li><span class="pub-title">Human detection utilizing adaptive background mixture models and improved histogram of oriented gradients</span><br>
-<strong>S. A. Chowdhury</strong>, M. M. S. Kowsar, K. Deb<br>
-<span class="venue">ICT Express</span>, vol. 4, no. 4, pp. 216-220, 2018</li>
-
-<li><span class="pub-title">Detection and tracking of humans based on improved histogram of oriented gradients and Kalman filter</span><br>
-<strong>S. A. Chowdhury</strong>, K. Deb, P. K. Dhar, M. A. F. M. R. Hasan<br>
-<span class="venue">Southeast Asian Journal of Sciences</span>, vol. 5, no. 2, pp. 137-152, 2017</li>
-</ul>
-
-**Conference Papers**
-
-<ul class="pubs">
-<li><span class="pub-title">Trustworthy graph networks for micro-expression recognition</span><br>
-<strong>S. A. Chowdhury</strong>, Y.-K. Lee<br>
-<span class="venue">Korea Computer Congress (KCC)</span>, 2026</li>
-
-<li><span class="pub-title">Sports-Net18: Various sports classification using transfer learning</span><br>
-M. Y. Farhad, S. Hossain, M. R. K. Tanvir, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">IEEE STI</span>, 2020</li>
-
-<li><span class="pub-title">Bangladeshi hand sign language recognition from video</span><br>
-U. Santa, F. Tazreen, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">IEEE ICCIT</span>, 2017</li>
-
-<li><span class="pub-title">Bangla handwritten characters recognition by using distance-based segmentation and histogram oriented gradients</span><br>
-N. Arefin, M. Hassan, M. Khaliluzzaman, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">IEEE R10-HTC</span>, 2017</li>
-
-<li><span class="pub-title">Detection and recognition of Bangladeshi road sign based on maximally stable extremal region</span><br>
-M. Shahed, M. A. U. Khan, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">IEEE EICT</span>, 2017</li>
-
-<li><span class="pub-title">Human activity recognition based on Gaussian mixture model and directive local binary pattern</span><br>
-S. K. Dhar, M. M. Hasan, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">IEEE ICECTE</span>, 2016</li>
-
-<li><span class="pub-title">Hand sign language recognition for Bangla alphabet using support vector machine</span><br>
-M. A. Uddin, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">IEEE ICISET</span>, 2016</li>
-
-<li><span class="pub-title">Occlusion handling and human detection based on histogram of oriented gradients for automatic video surveillance</span><br>
-<strong>S. A. Chowdhury</strong>, M. N. Uddin, M. M. S. Kowsar, K. Deb<br>
-<span class="venue">IEEE ICISET</span>, 2016</li>
-
-<li><span class="pub-title">An integrated approach to classify gender and ethnicity</span><br>
-M. A. Uddin, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">IEEE ICISET</span>, 2016</li>
-
-<li><span class="pub-title">Depiction of an interactive prevarication system during exigency situation</span><br>
-<strong>S. A. Chowdhury</strong>, A. Imteaj, B. Ray, M. E. Omar<br>
-<span class="venue">IEEE ICEEICT</span>, 2016</li>
-
-<li><span class="pub-title">Bangladeshi vehicle digital license plate recognition for metropolitan cities using support vector machine</span><br>
-M. A. Uddin, J. B. Joolee, <strong>S. A. Chowdhury</strong><br>
-<span class="venue">ICAICT</span>, 2016</li>
-</ul>
-
-**Book Chapters**
-
-<ul class="pubs">
-<li><span class="pub-title">An approach to ensure public safety using masked face recognition</span><br>
-J. I. Chowdhury, S. A. Nishi, U. Aymon, T. Ahsan, <strong>S. A. Chowdhury</strong>, M. J. A. Patwary<br>
-<span class="venue">Data-Driven Applications for Emerging Technologies</span>, pp. 138-152, 2025</li>
-
-<li><span class="pub-title">Bengali poem generation using deep learning approach</span><br>
-M. K. A. Chy, M. A. Rahman, A. K. M. Masum, <strong>S. A. Chowdhury</strong>, M. G. R. Alam, M. S. I. Khan<br>
-<span class="venue">Intelligent Computing Paradigm and Cutting-edge Technologies (ICICCT 2019)</span>, Springer, 2020</li>
-</ul>
-
-**Patents**
-
-<ul class="pubs">
-<li><span class="pub-title">Graph data augmentation method using a dual encoder gate decoder and a computing device performing the same</span><br>
-Y.-K. Lee, <strong>S. A. Chowdhury</strong>, M. A. Uddin<br>
-Korean Patent Application No. 10-2026-0173029, filed September 10, 2026</li>
 </ul>
 
 Full list on [Google Scholar](https://scholar.google.com/citations?user=y_pRgUIAAAAJ).
