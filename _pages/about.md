@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Ph.D. candidate in Computer Science and Engineering at [Kyung Hee University](https://www.khu.ac.kr/), working in the Data and Knowledge Engineering Lab under the supervision of Prof. Young-Koo Lee. I started my Ph.D. in March 2022 and expect to graduate in February 2027. **I am currently looking for postdoctoral positions starting March 2027.**
+I am a Ph.D. candidate in Computer Science and Engineering at [Kyung Hee University](https://www.khu.ac.kr/), working in the [Data and Knowledge Engineering Lab](https://www.dkelab.kr/) under the supervision of [Prof. Young-Koo Lee](https://www.dkelab.kr/members/professor). I started my Ph.D. in March 2022 and expect to graduate in February 2027. **I am currently looking for postdoctoral positions starting March 2027.**
 
 My dissertation, *A Unified Framework for Human-Centric Spatio-Temporal Graph Learning with Dynamic Graph Modeling and Adaptive Modulation*, proposes a single spatio-temporal graph architecture that is evaluated across eleven benchmarks spanning EEG-based seizure detection, video-based facial expression recognition, and skeleton-based human action recognition. Alongside this, I work on **healthcare AI**: offline reinforcement learning for personalized insulin dosing in ICU patients, and machine learning for predicting rapid lung function decline in COPD. In 2026 my research resulted in six SCIE journal articles, five as first author, including *IEEE Transactions on Affective Computing*, *Knowledge-Based Systems*, and *Scientific Reports*.
 
@@ -24,6 +24,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 ## News
 
 <p>
+<strong>2026</strong> Selected as an <span class="accent">InnoCORE Postdoctoral Fellow</span>.<br>
 <strong>Sep 2026</strong> Korean patent application filed for DEGD, our graph data augmentation method.<br>
 <strong>Jul 2026</strong> Our multicenter offline RL study on ICU insulin dosing is published in <span class="accent">Scientific Reports</span>.<br>
 <strong>2026</strong> Paper accepted to <span class="accent">IEEE Transactions on Affective Computing</span>: a unified framework for macro and micro expression recognition.<br>
@@ -45,37 +46,35 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 
 ## Publications
 
-Undergraduate students I supervised are marked with &dagger;. The full list with citations is on [Google Scholar](https://scholar.google.com/citations?user=y_pRgUIAAAAJ).
-
 **Journal Articles**
 
 <ul class="pubs">
 <li><span class="pub-title">A unified framework for macro and micro expression recognition using dynamic facial graph modeling and visual stream</span> <a href="https://doi.org/10.1109/TAFFC.2026.3735247">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, M. A. Uddin, Y.-K. Lee<br>
-<span class="venue">IEEE Transactions on Affective Computing</span>, 2026 (IF 11.3)</li>
+<span class="venue">IEEE Transactions on Affective Computing</span>, 2026 <span class="if-badge">IF 11.3</span></li>
 
 <li><span class="pub-title">DEGD: Learning a dual-encoder gated decoder for graph data augmentation</span> <a href="https://doi.org/10.1016/j.knosys.2026.116175">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, M. A. Uddin, Y.-K. Lee<br>
-<span class="venue">Knowledge-Based Systems</span>, vol. 346, 116175, 2026 (IF 8.0)</li>
+<span class="venue">Knowledge-Based Systems</span>, vol. 346, 116175, 2026 <span class="if-badge">IF 8.0</span></li>
 
 <li><span class="pub-title">Multicenter retrospective study of offline reinforcement learning for insulin dosing during parenteral to enteral nutrition transition in ICU patients</span> <a href="https://doi.org/10.1038/s41598-026-63234-3">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, G. Y. Shin, S. E. Lee, S. S. Han, S. R. Kim, Y.-K. Lee, J. Park<br>
-<span class="venue">Scientific Reports</span>, vol. 16, 33559, 2026 (IF 4.9)</li>
+<span class="venue">Scientific Reports</span>, vol. 16, 33559, 2026 <span class="if-badge">IF 4.9</span></li>
 
 <li><span class="pub-title">PaCE-RL: Context-aware reinforcement learning for personalized glycemic control in ICU nutrition transition</span> <a href="https://doi.org/10.1109/ACCESS.2026.3659181">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, S. E. Lee, Y.-K. Lee, J. Park<br>
-<span class="venue">IEEE Access</span>, vol. 14, pp. 22514-22532, 2026 (IF 4.2)</li>
+<span class="venue">IEEE Access</span>, vol. 14, pp. 22514-22532, 2026 <span class="if-badge">IF 4.2</span></li>
 
 <li><span class="pub-title">Spatio-temporal motion adaptive graph convolutional network for facial micro-expression recognition</span> <a href="https://doi.org/10.1007/s11760-026-05198-5">[paper]</a><br>
 <strong>S. A. Chowdhury</strong>, M. A. Uddin, Y.-K. Lee<br>
-<span class="venue">Signal, Image and Video Processing</span>, vol. 20, no. 3, 2026 (IF 2.7)</li>
+<span class="venue">Signal, Image and Video Processing</span>, vol. 20, no. 3, 2026 <span class="if-badge">IF 2.7</span></li>
 
 <li><span class="pub-title">Semantic Skyline: Multi-embedding skyline query processing for RAG workloads in vector databases</span> <a href="https://doi.org/10.1109/ACCESS.2026.3724578">[paper]</a><br>
 M. A. Rahman, T. Kim, <strong>S. A. Chowdhury</strong>, M. M. K. Rasel, Y.-K. Lee<br>
-<span class="venue">IEEE Access</span>, vol. 14, pp. 128780-128808, 2026 (IF 4.2)</li>
+<span class="venue">IEEE Access</span>, vol. 14, pp. 128780-128808, 2026 <span class="if-badge">IF 4.2</span></li>
 
 <li><span class="pub-title">Facial expression recognition based on multi-radius local gradient binary pattern</span><br>
-S. Yasmin&dagger;, <strong>S. A. Chowdhury</strong><br>
+S. Yasmin, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">International Journal of Imaging and Robotics</span>, vol. 20, no. 4, pp. 20-30, 2020</li>
 
 <li><span class="pub-title">Human detection utilizing adaptive background mixture models and improved histogram of oriented gradients</span><br>
@@ -95,23 +94,23 @@ S. Yasmin&dagger;, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">Korea Computer Congress (KCC)</span>, 2026</li>
 
 <li><span class="pub-title">Sports-Net18: Various sports classification using transfer learning</span><br>
-M. Y. Farhad&dagger;, S. Hossain&dagger;, <strong>S. A. Chowdhury</strong><br>
+M. Y. Farhad, S. Hossain, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">IEEE STI</span>, 2020</li>
 
 <li><span class="pub-title">Bangladeshi hand sign language recognition from video</span><br>
-U. Santa&dagger;, F. Tazreen&dagger;, <strong>S. A. Chowdhury</strong><br>
+U. Santa, F. Tazreen, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">IEEE ICCIT</span>, 2017</li>
 
 <li><span class="pub-title">Bangla handwritten characters recognition by using distance-based segmentation and histogram oriented gradients</span><br>
-N. Arefin&dagger;, M. Hassan&dagger;, M. Khaliluzzaman, <strong>S. A. Chowdhury</strong><br>
+N. Arefin, M. Hassan, M. Khaliluzzaman, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">IEEE R10-HTC</span>, 2017</li>
 
 <li><span class="pub-title">Detection and recognition of Bangladeshi road sign based on maximally stable extremal region</span><br>
-M. Shahed&dagger;, M. A. U. Khan&dagger;, <strong>S. A. Chowdhury</strong><br>
+M. Shahed, M. A. U. Khan, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">IEEE EICT</span>, 2017</li>
 
 <li><span class="pub-title">Human activity recognition based on Gaussian mixture model and directive local binary pattern</span><br>
-S. K. Dhar&dagger;, M. M. Hasan&dagger;, <strong>S. A. Chowdhury</strong><br>
+S. K. Dhar, M. M. Hasan, <strong>S. A. Chowdhury</strong><br>
 <span class="venue">IEEE ICECTE</span>, 2016</li>
 
 <li><span class="pub-title">Hand sign language recognition for Bangla alphabet using support vector machine</span><br>
@@ -154,6 +153,8 @@ M. K. A. Chy, M. A. Rahman, A. K. M. Masum, <strong>S. A. Chowdhury</strong>, M.
 Y.-K. Lee, <strong>S. A. Chowdhury</strong>, M. A. Uddin<br>
 Korean Patent Application No. 10-2026-0173029, filed September 10, 2026</li>
 </ul>
+
+Full list on [Google Scholar](https://scholar.google.com/citations?user=y_pRgUIAAAAJ).
 
 ## Research Projects
 
