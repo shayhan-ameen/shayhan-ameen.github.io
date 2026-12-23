@@ -84,7 +84,7 @@ author:
   avatar           : "profile.png"
   bio              : "PhD Candidate, Data and Knowledge Engineering Lab, Kyung Hee University"
   location         : "Suwon, South Korea"
-  employer         : "Kyung Hee University"
+  employer         :
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=y_pRgUIAAAAJ&hl"
   email            : "shayhan@khu.ac.kr"
