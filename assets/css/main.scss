@@ -48,7 +48,7 @@ html, body, .page__content, .page__content p, .page__content li, .page__content 
   line-height: 1.6em;
   color: #000;
 }
-.page__content strong, .page__content b { font-weight: 500; }
+.page__content strong, .page__content b { font-weight: 400; }
 h1, h2, h3, h4, h5, h6, .author__name, .page__title {
   font-family: 'Roboto', sans-serif;
   font-weight: bold;
@@ -60,7 +60,7 @@ h1, h2, h3, h4, h5, h6, .author__name, .page__title {
   padding-bottom: 0.3em;
   border-bottom: 1px solid #f2f3f3;
 }
-a, a:visited { font-family: 'Roboto Slab', serif; color: #0E710E; text-decoration: none; word-wrap: break-word; }
+a, a:visited { font-family: 'Roboto', sans-serif; font-weight: 300; color: #0E710E; text-decoration: none; word-wrap: break-word; }
 a:hover { color: #0b550b; text-decoration: underline; }
 .page__content a { text-decoration: none; }
 .page__content a:hover { text-decoration: underline; }
@@ -74,7 +74,7 @@ a:hover { color: #0b550b; text-decoration: underline; }
 .old-news summary::-webkit-details-marker { display: none; }
 .old-news summary::before { content: "\25B8 "; }
 .old-news[open] summary::before { content: "\25BE "; }
-.pub-title { font-size: 1.05em; font-weight: 500; }
+.pub-title { font-size: 1.1em; font-weight: 400; }
 .page__content ul.pubs > li { margin-bottom: 0.9em; }
 .page__content ul.plain { list-style: none; margin-left: 0; }
 .page__content ul.plain > li { margin-bottom: 0.35em; }
