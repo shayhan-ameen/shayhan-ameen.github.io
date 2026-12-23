@@ -24,7 +24,7 @@ Before my Ph.D., I was an Assistant Professor of Computer Science and Engineerin
 ## News
 
 <p>
-<strong>2026</strong> Selected as an <span class="accent">InnoCORE Postdoctoral Fellow</span>.<br>
+<strong>Dec 2026</strong> Selected as an <span class="accent">InnoCORE Postdoctoral Fellow</span>.<br>
 <strong>Sep 2026</strong> Korean patent application filed for DEGD, our graph data augmentation method.<br>
 <strong>Jul 2026</strong> Our multicenter offline RL study on ICU insulin dosing is published in <span class="accent">Scientific Reports</span>.<br>
 <strong>2026</strong> Paper accepted to <span class="accent">IEEE Transactions on Affective Computing</span>: a unified framework for macro and micro expression recognition.<br>
