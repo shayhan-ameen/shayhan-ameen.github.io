@@ -165,8 +165,10 @@ Researcher. Built models on longitudinal clinical and spirometry data to predict
 
 <ul class="pubs">
 <li><strong>Ph.D.</strong> in Computer Science and Engineering, <strong>Kyung Hee University</strong>, South Korea, <span style="font-size:0.9em">Mar. 2022 - Feb. 2027 (expected)</span><br>
+Dissertation: <em>A Unified Framework for Human-Centric Spatio-Temporal Graph Learning with Dynamic Graph Modeling and Adaptive Modulation</em><br>
 Advisor: Prof. Young-Koo Lee</li>
 <li><strong>M.Sc.</strong> in Computer Science and Engineering, <strong>Chittagong University of Engineering and Technology (CUET)</strong>, Bangladesh, <span style="font-size:0.9em">2013 - 2017</span><br>
+Thesis: <em>Human Region Detection and Tracking in Video Sequences Based on Histograms of Oriented Gradients</em><br>
 Advisor: Prof. Kaushik Deb</li>
 <li><strong>B.Sc.</strong> in Computer Science and Engineering, <strong>International Islamic University Chittagong (IIUC)</strong>, Bangladesh, <span style="font-size:0.9em">2009 - 2012</span> <span class="venue"><em>(graduated with distinction, 1st in the department)</em></span></li>
 </ul>
