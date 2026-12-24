@@ -144,9 +144,8 @@ Do all of these together:
 
 ## 5. Known open items (as of 23 Dec 2026)
 
-- TAFFC GIF (`images/pubs/taffc.gif`): the emotion labels (Happiness, Sadness, Anger,
-  Disgust, Surprise, Fear) follow the order the paper's text discusses Fig. 9. Verify
-  against the original figure; regenerate if a column is mislabeled.
+- TAFFC GIF (`images/pubs/taffc.gif`): emotion labels confirmed by the author on
+  24 Dec 2026. Column order of Fig. 9 is Anger, Disgust, Fear, Happiness, Sadness, Surprise.
 - TAFFC and SIVP thumbnails show faces from expression datasets (CASME II, SAMM, AFEW,
   CAS(ME)3). Dataset licenses often restrict redistribution of face images outside the
   paper. If in doubt, replace with an architecture crop (the earlier `taffc.png` used the
@@ -179,7 +178,6 @@ Give these answers to whoever updates the site (copy, fill in, paste):
 10. News items to add, with month: ____
 11. Papers to remove from Selected Publications, if any: ____
 12. New CV PDF attached? yes / no. Remove phone numbers from it? yes / no
-13. Correct emotion order for the six columns of TAFFC Fig. 9 (left to right): ____
 14. Keep dataset face images in the thumbnails? yes / no
 15. Updated Google Scholar numbers (citations, h-index, i10): ____
 16. New reviewer or service roles to add: ____
