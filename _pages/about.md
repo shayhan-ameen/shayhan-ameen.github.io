@@ -175,7 +175,7 @@ Advisor: Prof. Kaushik Deb</li>
 
 ## Honors and Awards
 
-<ul class="plain">
+<ul class="plain bullets">
 <li><strong>K-STAR Visa Track for Outstanding Science and Technology Talent</strong>, nominated by Kyung Hee University, 2026</li>
 <li><strong>Kyung Hee University President Scholarship</strong> (graduate research scholarship), 2022 - 2023</li>
 <li><strong>Best Teacher, Teaching Efficiency Rating</strong>, Department of CSE, IIUC, 2018 - 2022</li>
@@ -190,7 +190,7 @@ At IIUC (2013 - 2022) I taught Pattern Recognition and Image Processing, Compute
 
 Undergraduate theses I supervised that led to publications:
 
-<ul class="plain">
+<ul class="plain bullets">
 <li>M. Y. Farhad and S. Hossain, Sports-Net18: sports classification using transfer learning, IEEE STI 2020</li>
 <li>S. Yasmin, facial expression recognition based on multi-radius local gradient binary pattern, Int. J. Imaging and Robotics 2020</li>
 <li>U. Santa and F. Tazreen, Bangladeshi hand sign language recognition from video, IEEE ICCIT 2017</li>
