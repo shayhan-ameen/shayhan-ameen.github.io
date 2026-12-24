@@ -101,4 +101,6 @@ a:hover { color: #0b550b; text-decoration: underline; }
 @media (max-width: 600px) { .pub { flex-direction: column; } .pub-left { width: 100%; max-width: 260px; } }
 .page__content p.news { text-align: left; }
 .page__content ul.plain.bullets { list-style: disc; margin-left: 1.3em; }
-.author__name { font-family: 'Sacramento', cursive; font-weight: 400; font-size: 2em; line-height: 1.1; color: #000; }
+@font-face { font-family: 'Sacramento'; font-style: normal; font-weight: 400; font-display: swap;
+  src: url('/assets/fonts/sacramento-latin-400-normal.woff2') format('woff2'), url('/assets/fonts/sacramento-latin-400-normal.woff') format('woff'); }
+.author__name, .author__name a { font-family: 'Sacramento', cursive !important; font-weight: 400; font-size: 2em; line-height: 1.1; color: #000; }
